@@ -1,6 +1,6 @@
 # From internet text to an AI assistant
 
-My files for the Build-A-LLM case, following the steps in the case description and Andrej Karpathy's video.
+My files for the Build-A-LLM case, following the steps in the case description.
 
 | Folder | Step | Files |
 |---|---|---|
