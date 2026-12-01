@@ -1,0 +1,5 @@
+sold=1035 returned=72 kept=963 unsold=212 price=57.1120
+revenue=59535.6560 costs=58605.20 profit=EUR 930.46
+larger of 9.11 and 9.9: 9.9
+r's in strawberry: 3
+every third character of Ubiquitous: Uqts
